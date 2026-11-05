@@ -4,8 +4,6 @@ class Activity
     protected string _name;
     protected string _description;
     protected int _duration;
-    protected string _startMessage;
-    protected string _endMessage;
 
     public Activity(int duration)
     {
