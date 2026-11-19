@@ -1,0 +1,3 @@
+0
+SimpleGoal|Successfuly run Dnd|Have a good session that sets up a second session and gets the players curious|500|False
+EternalGoal|Practice Piano|Play 1 song you know and practice at least 1 new song|200|False
